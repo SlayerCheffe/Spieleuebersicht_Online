@@ -1,3 +1,3 @@
 # Slayer Cheffes Spieleübersicht (online)
 
-https://slayercheffe.github.io/Spiele-bersicht_Online/
+https://slayercheffe.github.io/Spieleuebersicht_Online/
