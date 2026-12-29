@@ -97,7 +97,11 @@ window.ONLINE={
      "Handyseite: dieselbe Übersicht online, jede Kachel öffnet die aktuelle Webseite des Spiels",
      "Handyseite: Spiele ohne Webseite sind grau mit „nur am PC“",
      "Handyseite: Vom Home-Bildschirm gestartet laufen die Spiele ohne Browser-Leiste",
-     "Handyseite: Zurück geht es im Menü des Spiels über „Zur Spieleübersicht“, mit Rückfrage"
+     "Handyseite: Zurück geht es im Menü des Spiels über „Zur Spieleübersicht“, mit Rückfrage",
+     "Zwei Programme zum Vergleichen: „Reiter“ öffnet Spiele im selben Fenster, „Fenster“ wie bisher in einem neuen",
+     "Reiter: mehrere Spiele gleichzeitig offen, zuerst mit den acht Klassikern (ab Spiele-Klassiker 0.7.1)",
+     "Reiter: verdeckte Spiele halten an, mit Mitspielern erst, wenn du dran bist",
+     "Menü: „Spieleübersicht beenden“ in Gelb"
     ]
    }
   ]
