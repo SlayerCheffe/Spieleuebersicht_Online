@@ -1,0 +1,46 @@
+@font-face{font-family:Kanit;font-style:italic;font-weight:900;src:url(schrift/kanit-latin-900-italic.woff2)}
+@font-face{font-family:Kanit;font-style:italic;font-weight:700;src:url(schrift/kanit-latin-700-italic.woff2)}
+@font-face{font-family:Kanit;font-style:normal;font-weight:500;src:url(schrift/kanit-latin-500-normal.woff2)}
+:root{--g:#FDE100;--s:#0b0b0a;--l:clamp(12px,1.1vw,24px);--b:min(17.4vw,20vh);
+/* fünf Kacheln je Reihe, drei Reihen passen ohne Scrollen auf den Bildschirm */
+--k:min(calc((100vw - 6*var(--l))/5),calc((100vh - var(--b) - 4*var(--l) - 8px)/3*1.29))}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#1c1b18;color:#fff;font:500 18px/1.4 Kanit,"Segoe UI",sans-serif}
+.banner{position:relative;height:var(--b);background:var(--s);overflow:hidden;border-bottom:4px solid var(--g)}
+.banner svg{display:block;height:100%;width:auto}
+.streifen{position:absolute;right:0;top:0;height:100%;width:calc(var(--b)*1.1);background:#1d1c18;clip-path:polygon(38% 0,43% 0,14% 100%,9% 100%,9% 100%,14% 100%,43% 0,50% 0,60% 0,31% 100%,21% 100%,50% 0,67% 0,100% 0,100% 100%,38% 100%,67% 0)}
+.knopf{font:italic 700 20px/1 Kanit,sans-serif;color:var(--s);background:var(--g);border:0;border-radius:6px;padding:14px 20px;min-height:46px;cursor:pointer}
+.knopf.zwei{background:#3a3832;color:#fff}
+#menueKnopf{position:absolute;right:var(--l);top:50%;transform:translateY(-50%)}
+main{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--l);padding:var(--l);max-width:calc(5*var(--k) + 6*var(--l) + 2px);margin:auto}
+.kachel{width:max(var(--k),210px);aspect-ratio:1.29;padding:0;border:0;background:var(--s);color:#fff;display:flex;flex-direction:column;overflow:hidden;cursor:pointer;text-align:left;border-radius:6px;transition:transform .15s}
+.kachel img{width:100%;flex:1 1 0;min-height:0;object-fit:cover;display:block}
+.kachel span{flex:none;display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:4px solid var(--g);padding:.3em .7em;font:italic 900 max(17px,calc(var(--k)*.064))/1.25 Kanit,sans-serif;text-transform:uppercase;white-space:nowrap}
+.kachel small{font:500 max(13px,calc(var(--k)*.04))/1 Kanit,sans-serif;text-transform:none;color:#cfcab8}
+.kachel:hover,.kachel:focus-visible{transform:scale(1.035);outline:5px solid var(--g);outline-offset:0;z-index:1}
+.kachel.fehlt img{filter:grayscale(1) brightness(.55)}.kachel.fehlt span{border-color:#6d6a60;color:#a9a593}
+.knopf:focus-visible,input:focus-visible,select:focus-visible{outline:4px solid #fff;outline-offset:2px}
+#hinweis{position:fixed;inset:0;background:rgba(11,11,10,.86);display:grid;place-content:center;justify-items:center;gap:18px;text-align:center;font:italic 900 clamp(26px,3.4vw,60px)/1.2 Kanit,sans-serif;color:var(--g);z-index:5;padding:30px}
+#hinweis[hidden]{display:none}#hinweis p{margin:0;max-width:26em;color:#fff;font:500 22px/1.45 Kanit,sans-serif;overflow-wrap:anywhere}
+dialog{background:#26251f;color:#fff;border:0;border-top:6px solid var(--g);border-radius:8px;padding:26px 30px;width:min(860px,92vw);max-height:88vh;overflow:auto}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+h2{font:italic 900 32px/1.1 Kanit,sans-serif;margin:0 0 18px;color:var(--g)}h3{font:italic 700 22px/1.2 Kanit,sans-serif;margin:24px 0 8px}
+.reihe{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.liste{display:grid;gap:12px}
+label{display:block;margin-bottom:6px}
+input,select{font:500 18px/1.2 Kanit,"Segoe UI",sans-serif;color:#fff;background:var(--s);border:2px solid #6d6a60;border-radius:6px;padding:10px 12px;min-height:46px;max-width:100%}
+input{width:100%}
+.vers{display:grid;grid-template-columns:1fr minmax(190px,auto);gap:10px 16px;align-items:center}
+.klein{color:#cfcab8;font-size:16px;overflow-wrap:anywhere}.fehler{color:#ffb3a8}
+li{margin:4px 0}
+@media(prefers-reduced-motion:reduce){.kachel{transition:none}}
+.banner .schmal{display:none}a.kachel{text-decoration:none}
+/* Handy und kleines Tablet: Kacheln nebeneinander, so viele wie passen, Seite scrollt */
+@media(max-width:900px),(max-height:560px){
+:root{--l:12px;--b:min(17.4vw,120px)}
+main{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));max-width:none;padding:12px max(12px,env(safe-area-inset-right)) calc(20px + env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.kachel{width:auto}.kachel span{font-size:clamp(13px,4vw,17px);padding:.45em .6em;flex-wrap:wrap;gap:0 8px}
+h2{font-size:28px}dialog{padding:20px}.vers{grid-template-columns:1fr}
+}
+@media(max-width:560px){:root{--b:36.9vw}.banner .breit,.streifen{display:none}.banner .schmal{display:block;width:100%}
+#menueKnopf{position:static;transform:none;display:block;width:calc(100% - 24px);margin:12px 12px 0;padding:12px}.banner{height:auto;border:0;overflow:visible}.banner .schmal{height:auto;border-bottom:4px solid var(--g)}
+main{grid-template-columns:1fr 1fr}}

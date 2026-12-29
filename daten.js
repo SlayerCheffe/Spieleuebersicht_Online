@@ -1,0 +1,103 @@
+window.ONLINE={
+ "spiele": [
+  {
+   "id": "weltfussball",
+   "name": "Weltfussball",
+   "bild": "weltfussball",
+   "url": "/Weltfussball-Webseite/"
+  },
+  {
+   "id": "welteroberung",
+   "name": "Welteroberung",
+   "bild": "welteroberung",
+   "url": "/Taktoonline/"
+  },
+  {
+   "id": "bang",
+   "name": "Bang!",
+   "bild": "bang",
+   "url": "/Bang-Webseite/"
+  },
+  {
+   "id": "familienduell",
+   "name": "Familien Duell",
+   "bild": "familienduell",
+   "url": ""
+  },
+  {
+   "id": "gilden",
+   "name": "Spiel der Gilden",
+   "bild": "gilden",
+   "url": ""
+  },
+  {
+   "id": "muehle",
+   "name": "Mühle",
+   "bild": "muehle",
+   "url": "/Spiele-Klassiker-online/?spiel=muehle"
+  },
+  {
+   "id": "dame",
+   "name": "Dame",
+   "bild": "dame",
+   "url": "/Spiele-Klassiker-online/?spiel=dame"
+  },
+  {
+   "id": "backgammon",
+   "name": "Backgammon",
+   "bild": "backgammon",
+   "url": "/Spiele-Klassiker-online/?spiel=backgammon"
+  },
+  {
+   "id": "schiffe",
+   "name": "Schiffe versenken",
+   "bild": "schiffe",
+   "url": "/Spiele-Klassiker-online/?spiel=schiffe"
+  },
+  {
+   "id": "uboot",
+   "name": "U-Boot-Jagd",
+   "bild": "uboot",
+   "url": "/Spiele-Klassiker-online/?spiel=uboot"
+  },
+  {
+   "id": "maedn",
+   "name": "Figurenjagd",
+   "bild": "maedn",
+   "url": "/Spiele-Klassiker-online/?spiel=maedn"
+  },
+  {
+   "id": "malefiz",
+   "name": "Gipfelsturm",
+   "bild": "malefiz",
+   "url": "/Spiele-Klassiker-online/?spiel=malefiz"
+  },
+  {
+   "id": "festung",
+   "name": "Festungsspiel",
+   "bild": "festung",
+   "url": "/Spiele-Klassiker-online/?spiel=festung"
+  }
+ ],
+ "versionen": {
+  "version": "0.1",
+  "historie": [
+   {
+    "version": "0.1",
+    "datum": "29.12.2026",
+    "punkte": [
+     "Erste Fassung der Spieleübersicht für PC und Fernseher",
+     "Banner im Design „Sportlich“ mit eigenem Logo",
+     "13 Kacheln mit gezeichneten Bildern, jeder Klassiker mit eigener Kachel",
+     "Klick auf eine Kachel startet das Spiel in der neuesten Version aus dem Spieleordner",
+     "Nach dem Spiel kommt die Übersicht von selbst zurück",
+     "Einstellungen: Spieleordner ändern, bei Bedarf eine ältere Version festlegen, neu suchen",
+     "Start als .exe im Edge-Vollbild ohne Favoritenleiste, wahlweise im Fenster",
+     "Login vorbereitet, noch nicht eingeschaltet",
+     "Handyseite: dieselbe Übersicht online, jede Kachel öffnet die aktuelle Webseite des Spiels",
+     "Handyseite: Spiele ohne Webseite sind grau mit „nur am PC“"
+    ]
+   }
+  ]
+ }
+};

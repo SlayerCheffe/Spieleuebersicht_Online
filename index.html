@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slayer Cheffes Spieleübersicht</title>
+<link rel="icon" href="bilder/icon.png">
+<link rel="apple-touch-icon" href="bilder/icon.png">
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0b0b0a">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="banner">
+<svg class="breit" viewBox="0 0 1920 334" role="img" aria-label="Slayer Cheffes Spieleübersicht">
+<g fill="#FDE100"><polygon points="-60.7,0 323.3,0 214.7,334 -169.3,334"/><polygon points="426.3,0 455.3,0 346.7,334 317.7,334"/><polygon points="480.3,0 493.3,0 384.7,334 371.7,334"/></g>
+<circle cx="237" cy="167" r="155" fill="#0b0b0a"/><image href="bilder/logo.webp" x="96" y="26" width="282" height="282"/>
+<g font-family="Kanit" font-style="italic"><text x="526" y="178" font-size="140" font-weight="900" letter-spacing=".8" fill="#fff">SLAYER <tspan fill="#FDE100">CHEFFES</tspan></text>
+<polygon points="544,202 981,202 963,272 526,272" fill="#FDE100"/><text x="555" y="253" font-size="45" font-weight="700" letter-spacing="1.35" fill="#0b0b0a">SPIELEÜBERSICHT</text></g>
+</svg>
+<svg class="schmal" viewBox="0 0 390 144" role="img" aria-label="Slayer Cheffes Spieleübersicht">
+<g fill="#FDE100"><polygon points="-7.6,0 121.4,0 74.6,144 -54.4,144"/><polygon points="134.4,0 143.8,0 97,144 87.6,144"/><polygon points="152.4,0 156.7,0 109.9,144 105.6,144"/></g>
+<circle cx="70.5" cy="72" r="62.5" fill="#0b0b0a"/><image href="bilder/logo.webp" x="14" y="15.5" width="113" height="113"/>
+<g font-family="Kanit" font-style="italic"><text x="152" y="50" font-size="52" font-weight="900" fill="#fff">SLAYER</text><text x="152" y="95" font-size="52" font-weight="900" fill="#FDE100">CHEFFES</text>
+<polygon points="159,106 331,106 324,134 152,134" fill="#FDE100"/><text x="164" y="126" font-size="17.5" font-weight="700" letter-spacing=".5" fill="#0b0b0a">SPIELEÜBERSICHT</text></g>
+</svg>
+<i class="streifen" aria-hidden="true"></i>
+<button id="menueKnopf" class="knopf" aria-haspopup="dialog">☰ Menü</button>
+</header>
+<main id="kacheln"></main>
+<div id="hinweis" role="status" hidden></div>
+<dialog id="dialog"><div id="inhalt"></div></dialog>
+<script src="daten.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
