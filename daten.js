@@ -4,19 +4,19 @@ window.ONLINE={
    "id": "weltfussball",
    "name": "Weltfussball",
    "bild": "weltfussball",
-   "url": "/Weltfussball-Webseite/"
+   "url": "/Weltfussball-Webseite/?von=uebersicht"
   },
   {
    "id": "welteroberung",
    "name": "Welteroberung",
    "bild": "welteroberung",
-   "url": "/Taktoonline/"
+   "url": "/Taktoonline/?von=uebersicht"
   },
   {
    "id": "bang",
    "name": "Bang!",
    "bild": "bang",
-   "url": "/Bang-Webseite/"
+   "url": "/Bang-Webseite/?von=uebersicht"
   },
   {
    "id": "familienduell",
@@ -34,49 +34,49 @@ window.ONLINE={
    "id": "muehle",
    "name": "Mühle",
    "bild": "muehle",
-   "url": "/Spiele-Klassiker-online/?spiel=muehle"
+   "url": "/Spiele-Klassiker-online/?von=uebersicht&spiel=muehle"
   },
   {
    "id": "dame",
    "name": "Dame",
    "bild": "dame",
-   "url": "/Spiele-Klassiker-online/?spiel=dame"
+   "url": "/Spiele-Klassiker-online/?von=uebersicht&spiel=dame"
   },
   {
    "id": "backgammon",
    "name": "Backgammon",
    "bild": "backgammon",
-   "url": "/Spiele-Klassiker-online/?spiel=backgammon"
+   "url": "/Spiele-Klassiker-online/?von=uebersicht&spiel=backgammon"
   },
   {
    "id": "schiffe",
    "name": "Schiffe versenken",
    "bild": "schiffe",
-   "url": "/Spiele-Klassiker-online/?spiel=schiffe"
+   "url": "/Spiele-Klassiker-online/?von=uebersicht&spiel=schiffe"
   },
   {
    "id": "uboot",
    "name": "U-Boot-Jagd",
    "bild": "uboot",
-   "url": "/Spiele-Klassiker-online/?spiel=uboot"
+   "url": "/Spiele-Klassiker-online/?von=uebersicht&spiel=uboot"
   },
   {
    "id": "maedn",
    "name": "Figurenjagd",
    "bild": "maedn",
-   "url": "/Spiele-Klassiker-online/?spiel=maedn"
+   "url": "/Spiele-Klassiker-online/?von=uebersicht&spiel=maedn"
   },
   {
    "id": "malefiz",
    "name": "Gipfelsturm",
    "bild": "malefiz",
-   "url": "/Spiele-Klassiker-online/?spiel=malefiz"
+   "url": "/Spiele-Klassiker-online/?von=uebersicht&spiel=malefiz"
   },
   {
    "id": "festung",
    "name": "Festungsspiel",
    "bild": "festung",
-   "url": "/Spiele-Klassiker-online/?spiel=festung"
+   "url": "/Spiele-Klassiker-online/?von=uebersicht&spiel=festung"
   }
  ],
  "versionen": {
@@ -95,7 +95,9 @@ window.ONLINE={
      "Start als .exe im Edge-Vollbild ohne Favoritenleiste, wahlweise im Fenster",
      "Login vorbereitet, noch nicht eingeschaltet",
      "Handyseite: dieselbe Übersicht online, jede Kachel öffnet die aktuelle Webseite des Spiels",
-     "Handyseite: Spiele ohne Webseite sind grau mit „nur am PC“"
+     "Handyseite: Spiele ohne Webseite sind grau mit „nur am PC“",
+     "Handyseite: Vom Home-Bildschirm gestartet laufen die Spiele ohne Browser-Leiste",
+     "Handyseite: Zurück geht es im Menü des Spiels über „Zur Spieleübersicht“, mit Rückfrage"
     ]
    }
   ]
